@@ -1,0 +1,17 @@
+{
+    "Bavi": {
+        "phone": "123456789",
+        "email": "bavt23@gmail.com",
+        "address": "17,Anna nagar,Salem"
+    },
+    "Nisa": {
+        "phone": "98765432123",
+        "email": "nisa@8904",
+        "address": "143,Gandhi road, Chennai"
+    },
+    "Anvi": {
+        "phone": "1230987644",
+        "email": "diya@987002",
+        "address": "12,NEHRU STREET,THIRUCHENTHUR"
+    }
+}
